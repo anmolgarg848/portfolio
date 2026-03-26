@@ -18,7 +18,7 @@ export const profile = {
   availability: "Open to impactful data roles",
   email: "anmolgarg848@gmail.com",
   phone: "+91 8506060652",
-  linkedin: "#",
+  linkedin: "https://www.linkedin.com/in/anmol-garg-a98998173/",
   github: "#",
   leetcode: "#"
 };
