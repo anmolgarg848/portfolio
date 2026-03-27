@@ -13,8 +13,8 @@ export function ContactSection() {
       <div className="section-divider" />
       <SectionHeading
         eyebrow="Contact"
-        title="If you’re building something ambitious, let’s talk."
-        description="The cleanest way to reach me is by email, but LinkedIn and GitHub are here too. The form is intentionally minimal so the next step feels easy."
+        title="If you're hiring for data + AI systems, let's connect."
+        description="Built for teams that need someone who can own reliable data foundations and translate them into production-grade AI systems."
       />
       <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
         <motion.div
@@ -37,7 +37,10 @@ export function ContactSection() {
                     : "hover:border-accent/20 hover:bg-white/[0.06]"
                 }`}
               >
-                <div>
+                <div className="flex items-start gap-3">
+                  <div className="rounded-2xl border border-accent/20 bg-accentSoft p-2 text-accent">
+                    <item.icon size={16} />
+                  </div>
                   <p className="text-xs uppercase tracking-[0.24em] text-accent">{item.label}</p>
                   <p className="mt-2 text-sm text-white/80">{item.value}</p>
                 </div>
@@ -71,10 +74,10 @@ export function ContactSection() {
               />
             </label>
             <label className="text-sm text-white/80">
-              What are you building?
+              Message
               <textarea
                 rows={5}
-                placeholder="A quick note about the role, problem, or product."
+                placeholder="A quick note about the role, team, or opportunity."
                 className="mt-2 w-full rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3 text-sm text-white outline-none transition placeholder:text-white/25 focus:border-accent/30"
               />
             </label>
@@ -82,7 +85,7 @@ export function ContactSection() {
               type="submit"
               className="mt-2 inline-flex items-center justify-center rounded-full bg-white px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-accent"
             >
-              Send Inquiry
+              Send Message
             </button>
           </div>
         </motion.form>

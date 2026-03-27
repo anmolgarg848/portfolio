@@ -12,10 +12,10 @@ export function AboutSection() {
       <div className="section-divider" />
       <SectionHeading
         eyebrow="About"
-        title="Building data systems that reduce friction and create operational clarity."
+        title="From data platforms to intelligent systems."
         description={profile.summary}
       />
-      <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
+      <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -24,10 +24,10 @@ export function AboutSection() {
           className="glass-panel rounded-[2rem] p-8"
         >
           <p className="text-lg leading-8 text-white/88">
-            My work sits at the intersection of distributed data processing, cloud platforms, and workflow automation. I care about systems that not only scale technically, but also make day-to-day business operations measurably smoother.
+            My background started in data engineering, but the systems I design today are broader and more intelligent: ingestion, transformation, streaming, AI retrieval layers, vector search, and LLM-backed workflows built for real operational use.
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
-            {["Data Engineering", "Cloud Migration", "Workflow Automation"].map((item) => (
+            {["Data Engineering", "AI Systems", "RAG Workflows"].map((item) => (
               <div key={item} className="rounded-2xl border border-white/8 bg-white/[0.03] px-4 py-5 text-sm text-white/82">
                 {item}
               </div>

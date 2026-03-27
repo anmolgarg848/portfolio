@@ -11,8 +11,8 @@ export function ExperienceSection() {
       <div className="section-divider" />
       <SectionHeading
         eyebrow="Experience"
-        title="A timeline shaped by systems, scale, and measurable outcomes."
-        description="I’ve spent the last several years modernizing data platforms for organizations that needed both speed and trust. The through-line has always been impact you can measure."
+        title="Experience focused on platform reliability, performance, and delivery."
+        description="A concise timeline of the environments where I’ve built pipelines, improved data operations, and shipped production-facing systems."
       />
       <div className="relative pl-6 before:absolute before:left-2 before:top-2 before:h-[calc(100%-1rem)] before:w-px before:bg-white/10">
         {experiences.map((item, index) => (
@@ -32,17 +32,14 @@ export function ExperienceSection() {
               </div>
               <span className="text-sm text-muted">{item.period}</span>
             </div>
-            <p className="mt-5 max-w-3xl text-sm leading-7 text-muted md:text-base">{item.impact}</p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              {item.metrics.map((metric) => (
-                <span
-                  key={metric}
-                  className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs uppercase tracking-[0.18em] text-white/70"
-                >
-                  {metric}
-                </span>
+            <ul className="mt-5 space-y-3 text-sm leading-7 text-muted md:text-base">
+              {item.achievements.map((achievement) => (
+                <li key={achievement} className="flex gap-3">
+                  <span className="mt-2 h-1.5 w-1.5 rounded-full bg-accent" />
+                  <span>{achievement}</span>
+                </li>
               ))}
-            </div>
+            </ul>
           </motion.div>
         ))}
       </div>
