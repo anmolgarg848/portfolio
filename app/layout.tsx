@@ -21,15 +21,25 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://example.com"),
   title: `${profile.name} | ${profile.title}`,
   description:
-    "Premium portfolio built with Next.js, Tailwind CSS, and Framer Motion.",
+    "Premium portfolio of Anmol Garg, a Data & AI Engineer building intelligent systems across data platforms, LLM workflows, RAG, vector search, and cloud-scale pipelines.",
   keywords: [
     profile.name,
     profile.title,
+    "Data and AI Engineer",
+    "AI Data Engineer",
+    "Spark",
+    "Kafka",
+    "AWS",
+    "Azure",
+    "Airflow",
+    "LLM",
+    "RAG",
+    "Vector Search",
     "Portfolio"
   ],
   openGraph: {
     title: `${profile.name} | ${profile.title}`,
-    description: "Modern portfolio with a live-resume feel and premium minimal presentation.",
+    description: "Premium dark-mode portfolio for a Data & AI Engineer, designed to impress recruiters and hiring managers.",
     url: "https://example.com",
     siteName: `${profile.name} Portfolio`,
     locale: "en_US",
@@ -38,7 +48,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `${profile.name} | ${profile.title}`,
-    description: "Modern portfolio with a live-resume feel and premium minimal presentation."
+    description: "Premium dark-mode portfolio for a Data & AI Engineer, designed to impress recruiters and hiring managers."
   },
   robots: {
     index: true,

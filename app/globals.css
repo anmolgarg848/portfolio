@@ -10,7 +10,7 @@
   --line: rgba(255, 255, 255, 0.08);
   --accent: #d7f06a;
   --accent-soft: rgba(215, 240, 106, 0.1);
-  --glow: rgba(215, 240, 106, 0.12);
+  --glow: rgba(215, 240, 106, 0.14);
 }
 
 * {
@@ -26,8 +26,9 @@ body {
   min-height: 100vh;
   overflow-x: hidden;
   background:
-    radial-gradient(circle at top left, rgba(215, 240, 106, 0.08), transparent 24%),
-    radial-gradient(circle at 88% 10%, rgba(255, 255, 255, 0.06), transparent 20%),
+    radial-gradient(circle at top left, rgba(215, 240, 106, 0.1), transparent 24%),
+    radial-gradient(circle at 88% 10%, rgba(35, 211, 142, 0.08), transparent 22%),
+    radial-gradient(circle at 50% 18%, rgba(160, 255, 194, 0.05), transparent 18%),
     linear-gradient(180deg, #06070b 0%, #08090f 32%, #06070b 100%);
   color: var(--foreground);
   font-feature-settings: "ss01" on, "cv01" on, "cv11" on;
@@ -85,7 +86,7 @@ a {
 }
 
 .text-gradient {
-  background: linear-gradient(120deg, #ffffff 0%, #edf6c1 45%, #d7f06a 100%);
+  background: linear-gradient(120deg, #ffffff 0%, #f2fcc1 35%, #d7f06a 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
